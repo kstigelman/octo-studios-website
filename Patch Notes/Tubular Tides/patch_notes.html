@@ -4,7 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Tubular Tides Patch Notes | Octo Studios</title>
+<title>Tubular Tides Patch Notes | Octo Dev Group</title>
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/favicon.png">
 
 <style>
 *{
@@ -14,9 +16,9 @@
 }
 
 body{
-    font-family:Arial, Helvetica, sans-serif;
-    background:#07131F;
-    color:#F4FAFF;
+    font-family:system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background:#FFFFFF;
+    color:#1D2733;
 }
 
 img {
@@ -34,9 +36,9 @@ header{
     top:0;
     width:100%;
     height:80px;
-    background:rgba(7,19,31,.88);
+    background:rgba(255,255,255,.92);
     backdrop-filter:blur(18px);
-    border-bottom:1px solid #29506A;
+    border-bottom:3px solid #EE9A8F;
     display:flex;
     justify-content:center;
     align-items:center;
@@ -52,9 +54,6 @@ header{
 .logo{
     width:56px;
     height:56px;
-    background:#222;
-    border-radius:50%;
-    border:2px solid #444;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -72,28 +71,32 @@ header h1{
 CONTENT SECTIONS
 ==========================*/
 a{
-    color:#39C6D6;
+    color:#347A75;
     text-decoration: none;
     transition:.2s;
 }
 
 a:hover{
-    color:#F28A45;
+    color:#B0564C;
 }
 
 .breadcrumb {
     padding: 120px 12% 20px;
     font-size: 1.1rem;
-    color: #b7b7b7;
+    color: #5B6673;
 }
 
 .breadcrumb span {
     margin: 0 10px;
-    color: #29506A;
+    color: #E6E9EE;
+}
+
+#breadcrumb-version {
+    color: #5B6673;
 }
 
 section.patch-notes {
-    background:#0D1E2C;
+    background:#FFFFFF;
     position:relative;
     z-index:2;
     padding: 20px 12% 100px;
@@ -104,28 +107,28 @@ PATCH CONTAINER
 ==========================*/
 
 .patch-container {
-    background:#162C3D;
+    background:#EFF7F6;
     border-radius:18px;
     padding: 45px;
-    border:1px solid #29506A;
-    box-shadow:0 12px 35px rgba(0,0,0,.3);
+    border:1px solid #CBE3E0;
+    box-shadow:0 12px 35px rgba(29,39,51,.06);
     min-height: 400px;
 }
 
 .patch-header {
-    border-bottom: 1px solid #29506A;
+    border-bottom: 1px solid #E6E9EE;
     padding-bottom: 25px;
     margin-bottom: 35px;
 }
 
 .patch-header h2 {
-    color: #F4FAFF;
+    color: #1D2733;
     font-size: 2.8rem;
     margin-bottom: 10px;
 }
 
 .patch-header .meta {
-    color: #39C6D6;
+    color: #347A75;
     font-size: 1.1rem;
     font-weight: bold;
 }
@@ -133,7 +136,7 @@ PATCH CONTAINER
 .patch-intro {
     font-size: 1.15rem;
     line-height: 1.8;
-    color: #bbbbbb;
+    color: #5B6673;
     margin-bottom: 40px;
 }
 
@@ -142,10 +145,10 @@ PATCH CONTAINER
 }
 
 .patch-category h3 {
-    color: #F28A45;
+    color: #B0564C;
     font-size: 1.8rem;
     margin-bottom: 20px;
-    border-bottom: 2px solid rgba(242, 138, 69, 0.2);
+    border-bottom: 2px solid #E6E9EE;
     padding-bottom: 8px;
     display: inline-block;
 }
@@ -153,7 +156,7 @@ PATCH CONTAINER
 .patch-category ul {
     list-style-position: inside;
     list-style-type: square;
-    color: #b7b7b7;
+    color: #5B6673;
 }
 
 .patch-category li {
@@ -164,12 +167,12 @@ PATCH CONTAINER
 }
 
 .patch-category li strong {
-    color: #39C6D6;
+    color: #347A75;
 }
 
 .loading-error {
     text-align: center;
-    color: #F28A45;
+    color: #B0564C;
     font-size: 1.4rem;
     padding: 50px 0;
 }
@@ -179,10 +182,11 @@ FOOTER
 ==========================*/
 
 footer{
-    background:#090909;
+    background:#FFFFFF;
+    border-top:1px solid #E6E9EE;
     padding:35px;
     text-align:center;
-    color:#666;
+    color:#5B6673;
 }
 
 /*==========================
@@ -216,9 +220,9 @@ MOBILE
     <div class="header-content">
         <div class="logo">
             <!-- Notice the ../../ to point back to your main folder for the image -->
-            <img src="../../OCTO.webp" alt="Octo Studios Logo">
+            <img src="../../assets/OCTO.png" alt="Octo Dev Group Logo">
         </div>
-        <h1>Octo Studios</h1>
+        <h1>Octo Dev Group</h1>
     </div>
 </header>
 
@@ -236,7 +240,7 @@ MOBILE
 </section>
 
 <footer>
-    © 2026 Octo Studios
+    © 2026 Octo Dev Group
 </footer>
 
 <script>
@@ -262,7 +266,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // 3. Render the data into the HTML
     function renderPatchNotes(data) {
         // Update the tab title and breadcrumb text
-        document.title = `${data.title} ${data.version} | Octo Studios`;
+        document.title = `${data.title} ${data.version} | Octo Dev Group`;
         document.getElementById('breadcrumb-version').textContent = `Update ${data.version}`;
 
         const container = document.getElementById('patch-container');
